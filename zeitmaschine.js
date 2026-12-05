@@ -1,5 +1,5 @@
 // Energie der Zeitmaschine
-let energie = 0;
+let energie = 999;
 
 function starten() {
   const anzeige = document.getElementById("anzeige");
